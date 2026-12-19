@@ -238,10 +238,10 @@
             "padding": 0.08,
             "recommendedLogoTone": "white",
             "points": [
-                { "x": 0.35, "y": 0.34 },
-                { "x": 0.65, "y": 0.34 },
-                { "x": 0.65, "y": 0.58 },
-                { "x": 0.35, "y": 0.58 }
+                { "x": 0.35, "y": 0.4298 },
+                { "x": 0.65, "y": 0.4298 },
+                { "x": 0.65, "y": 0.6698 },
+                { "x": 0.35, "y": 0.6698 }
             ]
         },
         {
@@ -258,10 +258,10 @@
             "padding": 0.08,
             "recommendedLogoTone": "original",
             "points": [
-                { "x": 0.35, "y": 0.34 },
-                { "x": 0.65, "y": 0.34 },
-                { "x": 0.65, "y": 0.58 },
-                { "x": 0.35, "y": 0.58 }
+                { "x": 0.3506, "y": 0.4571 },
+                { "x": 0.6506, "y": 0.4571 },
+                { "x": 0.6506, "y": 0.6971 },
+                { "x": 0.3506, "y": 0.6971 }
             ]
         },
         {
@@ -312,16 +312,16 @@
             "highlight": "",
             "warpType": "perspective",
             "curve": 0,
-            "blendMode": "normal",
+            "blendMode": "overlay",
             "opacity": 0.92,
             "shadowStrength": 0,
             "padding": 0.1,
-            "recommendedLogoTone": "white",
+            "recommendedLogoTone": "original",
             "points": [
-                { "x": 0.36, "y": 0.28 },
-                { "x": 0.64, "y": 0.28 },
-                { "x": 0.64, "y": 0.52 },
-                { "x": 0.36, "y": 0.52 }
+                { "x": 0.3626, "y": 0.5257 },
+                { "x": 0.6426, "y": 0.5257 },
+                { "x": 0.6426, "y": 0.7657 },
+                { "x": 0.3626, "y": 0.7657 }
             ]
         },
         {
@@ -418,17 +418,17 @@
             "padding": 0.12,
             "recommendedLogoTone": "original",
             "points": [
-                { "x": 0.38, "y": 0.34 },
-                { "x": 0.62, "y": 0.34 },
-                { "x": 0.62, "y": 0.76 },
-                { "x": 0.38, "y": 0.76 }
+                { "x": 0.4135, "y": 0.5062 },
+                { "x": 0.5918, "y": 0.5088 },
+                { "x": 0.5905, "y": 0.8866 },
+                { "x": 0.4115, "y": 0.891 }
             ]
         },
         {
             "id": "box-mailer-kraft",
             "name": "Box Mailer Kraft",
             "category": "packaging",
-            "image": "",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666227/mockups/mt9pjocgmjmlcswg7nes.jpg",
             "highlight": "",
             "warpType": "perspective",
             "curve": 0,
@@ -448,7 +448,7 @@
             "id": "box-skincare-putih",
             "name": "Kotak Kemasan Skincare Putih",
             "category": "packaging",
-            "image": "",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666227/mockups/whi3vhvbwjponi9odejx.jpg",
             "highlight": "",
             "warpType": "perspective",
             "curve": 0,
@@ -468,7 +468,7 @@
             "id": "botol-pump-skincare",
             "name": "Botol Pump Skincare Matte",
             "category": "packaging",
-            "image": "",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666226/mockups/czrotaiifmtw2swgbrgb.jpg",
             "highlight": "",
             "warpType": "cylinder",
             "curve": 0.16,
@@ -488,7 +488,7 @@
             "id": "botol-kaca-amber",
             "name": "Botol Kaca Amber Minuman",
             "category": "packaging",
-            "image": "",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666226/mockups/e5ujtxedemzwctdn7yiq.jpg",
             "highlight": "",
             "warpType": "cylinder",
             "curve": 0.15,
@@ -508,7 +508,7 @@
             "id": "kaleng-minuman-hitam",
             "name": "Kaleng Minuman Matte Hitam",
             "category": "packaging",
-            "image": "",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666226/mockups/jgllqkth5hycmqg6cnli.jpg",
             "highlight": "",
             "warpType": "cylinder",
             "curve": 0.16,
@@ -528,7 +528,7 @@
             "id": "cup-es-kopi",
             "name": "Cup Es Kopi Susu",
             "category": "packaging",
-            "image": "",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666227/mockups/thl4dgqq8afi5kwmkkd6.jpg",
             "highlight": "",
             "warpType": "cylinder",
             "curve": 0.15,
@@ -548,7 +548,7 @@
             "id": "paper-bowl-makanan",
             "name": "Paper Bowl Kemasan Makanan",
             "category": "packaging",
-            "image": "",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666227/mockups/vpg7dn22myktfslbyj1r.jpg",
             "highlight": "",
             "warpType": "cylinder",
             "curve": 0.14,
@@ -568,7 +568,7 @@
             "id": "box-pastry-putih",
             "name": "Kotak Pastry & Kue Putih",
             "category": "packaging",
-            "image": "",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666228/mockups/nrt1goc3vw6iwvfjrskm.jpg",
             "highlight": "",
             "warpType": "perspective",
             "curve": 0,
@@ -588,7 +588,7 @@
             "id": "pouch-kopi-hitam",
             "name": "Standing Pouch Kopi Hitam",
             "category": "packaging",
-            "image": "",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666228/mockups/wufuwhtc9rboythpobmx.jpg",
             "highlight": "",
             "warpType": "perspective",
             "curve": 0,
@@ -608,7 +608,7 @@
             "id": "paper-bag-kraft",
             "name": "Paper Bag Kraft Cokelat",
             "category": "packaging",
-            "image": "",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666228/mockups/lmccblwdpkm7rhiphwe2.jpg",
             "highlight": "",
             "warpType": "perspective",
             "curve": 0,
