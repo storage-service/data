@@ -1,1028 +1,1028 @@
 {
-"version": "1.1",
-"updatedAt": "2026-12-19",
-"categories": [
-{
-"id": "apparel",
-"label": "Apparel & Merch"
-},
-{
-"id": "packaging",
-"label": "Kemasan & F&B"
-},
-{
-"id": "stationery",
-"label": "Bisnis & Kantor"
-},
-{
-"id": "signage",
-"label": "Signage & Toko"
-},
-{
-"id": "digital",
-"label": "Digital & Gadget"
-}
-],
-"mockups": [
-{
-"id": "tote-bag-kanvas",
-"name": "Tote Bag Kanvas",
-"category": "apparel",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647648/mockups/qem1zzx842zmhsmbjafu.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.92,
-"shadowStrength": 0,
-"padding": 0.08,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.3296, "y": 0.5018 },
-{ "x": 0.6704, "y": 0.5044 },
-{ "x": 0.6717, "y": 0.8293 },
-{ "x": 0.3276, "y": 0.8329 }
-]
-},
-{
-"id": "kaos-hitam-studio",
-"name": "Kaos Polos Hitam",
-"category": "apparel",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647648/mockups/skturglopvzbyxhdg96a.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "normal",
-"opacity": 0.92,
-"shadowStrength": 0,
-"padding": 0.08,
-"recommendedLogoTone": "white",
-"points": [
-{ "x": 0.327, "y": 0.3451 },
-{ "x": 0.6526, "y": 0.3407 },
-{ "x": 0.6658, "y": 0.6841 },
-{ "x": 0.3197, "y": 0.6911 }
-]
-},
-{
-"id": "mug-keramik-putih",
-"name": "Mug Keramik Putih",
-"category": "packaging",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647648/mockups/bwfhwrp5m8gfxv5xrha0.jpg",
-"highlight": "",
-"warpType": "cylinder",
-"curve": 0.07,
-"blendMode": "multiply",
-"opacity": 0.94,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.3593, "y": 0.4234 },
-{ "x": 0.6202, "y": 0.4322 },
-{ "x": 0.6189, "y": 0.7096 },
-{ "x": 0.3607, "y": 0.7052 }
-]
-},
-{
-"id": "kartu-nama-meja",
-"name": "Kartu Nama Premium",
-"category": "stationery",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647647/mockups/v9nrfpc1avbex7sokutx.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.95,
-"shadowStrength": 0,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.2761, "y": 0.4234 },
-{ "x": 0.603, "y": 0.2535 },
-{ "x": 0.7628, "y": 0.4164 },
-{ "x": 0.4227, "y": 0.6057 }
-]
-},
-{
-"id": "signboard-dinding-kafe",
-"name": "Signboard Dinding Toko",
-"category": "signage",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647647/mockups/anxs6o3yirh2d5ucgw8y.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "normal",
-"opacity": 0.96,
-"shadowStrength": 0.25,
-"padding": 0.12,
-"recommendedLogoTone": "white",
-"points": [
-{ "x": 0.3329, "y": 0.3257 },
-{ "x": 0.6724, "y": 0.3697 },
-{ "x": 0.6717, "y": 0.6233 },
-{ "x": 0.3309, "y": 0.6717 }
-]
-},
-{
-"id": "kaos-putih-studio",
-"name": "Kaos Polos Putih",
-"category": "apparel",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647646/mockups/xw0sqsmmcxqqozu5s33l.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.92,
-"shadowStrength": 0,
-"padding": 0.08,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.3454, "y": 0.3706 },
-{ "x": 0.6651, "y": 0.375 },
-{ "x": 0.6558, "y": 0.7228 },
-{ "x": 0.3441, "y": 0.7201 }
-]
-},
-{
-"id": "cup-kopi-takeaway",
-"name": "Cup Kopi Takeaway",
-"category": "packaging",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647647/mockups/ghrhgmce9oqh3kgt8v45.jpg",
-"highlight": "",
-"warpType": "cylinder",
-"curve": 0.07,
-"blendMode": "multiply",
-"opacity": 0.94,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.3692, "y": 0.4542 },
-{ "x": 0.6341, "y": 0.4446 },
-{ "x": 0.61, "y": 0.72 },
-{ "x": 0.39, "y": 0.72 }
-]
-},
-{
-"id": "paper-bag-premium",
-"name": "Paper Bag Premium",
-"category": "packaging",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647646/mockups/wm6ypxvmtrennbvlndcm.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.93,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.3012, "y": 0.4701 },
-{ "x": 0.5938, "y": 0.5229 },
-{ "x": 0.5852, "y": 0.839 },
-{ "x": 0.2992, "y": 0.7747 }
-]
-},
-{
-"id": "standing-pouch-kemasan",
-"name": "Standing Pouch Kemasan",
-"category": "packaging",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647647/mockups/zuqveqifgtw5xyzcaarv.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.93,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.3433, "y": 0.3702 },
-{ "x": 0.6633, "y": 0.3702 },
-{ "x": 0.6733, "y": 0.7702 },
-{ "x": 0.3333, "y": 0.7702 }
-]
-},
-{
-"id": "laptop-meja-kerja",
-"name": "Layar Laptop di Meja",
-"category": "digital",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647646/mockups/ldg0drtxcacpw0axovwx.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.96,
-"shadowStrength": 0,
-"padding": 0.14,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.4353, "y": 0.2244 },
-{ "x": 0.8212, "y": 0.2585 },
-{ "x": 0.7846, "y": 0.6277 },
-{ "x": 0.397, "y": 0.559 }
-]
-},
-{
-"id": "hoodie-hitam-studio",
-"name": "Hoodie Hitam Polos",
-"category": "apparel",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662614/mockups/fwfv4ldzgp0iitwzhzlt.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "normal",
-"opacity": 0.92,
-"shadowStrength": 0,
-"padding": 0.08,
-"recommendedLogoTone": "white",
-"points": [
-{ "x": 0.35, "y": 0.4298 },
-{ "x": 0.65, "y": 0.4298 },
-{ "x": 0.65, "y": 0.6698 },
-{ "x": 0.35, "y": 0.6698 }
-]
-},
-{
-"id": "hoodie-abu-studio",
-"name": "Hoodie Abu-Abu Misty",
-"category": "apparel",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662614/mockups/y5tgned9qqydgftvzrck.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.92,
-"shadowStrength": 0,
-"padding": 0.08,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.3506, "y": 0.4571 },
-{ "x": 0.6506, "y": 0.4571 },
-{ "x": 0.6506, "y": 0.6971 },
-{ "x": 0.3506, "y": 0.6971 }
-]
-},
-{
-"id": "crewneck-cream-studio",
-"name": "Sweatshirt Crewneck Cream",
-"category": "apparel",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662614/mockups/aouc2tkjzugtt1hwv9wy.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.92,
-"shadowStrength": 0,
-"padding": 0.08,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.34, "y": 0.33 },
-{ "x": 0.66, "y": 0.33 },
-{ "x": 0.66, "y": 0.65 },
-{ "x": 0.34, "y": 0.65 }
-]
-},
-{
-"id": "topi-baseball-kanvas",
-"name": "Topi Baseball Kanvas",
-"category": "apparel",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662613/mockups/lakxka0ndwsu3v3saeqb.jpg",
-"highlight": "",
-"warpType": "cylinder",
-"curve": -0.09,
-"blendMode": "normal",
-"opacity": 0.93,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "white",
-"points": [
-{ "x": 0.3774, "y": 0.3626 },
-{ "x": 0.6174, "y": 0.3626 },
-{ "x": 0.6274, "y": 0.5626 },
-{ "x": 0.3674, "y": 0.5626 }
-]
-},
-{
-"id": "apron-kanvas-kafe",
-"name": "Apron Kanvas Barista",
-"category": "apparel",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662612/mockups/k8ninp8fsmkdmpoeoylg.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "overlay",
-"opacity": 0.92,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.3626, "y": 0.5257 },
-{ "x": 0.6426, "y": 0.5257 },
-{ "x": 0.6426, "y": 0.7657 },
-{ "x": 0.3626, "y": 0.7657 }
-]
-},
-{
-"id": "tumbler-matte-hitam",
-"name": "Tumbler Stainless Matte Hitam",
-"category": "apparel",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662612/mockups/nzemcbqowjtmfyozlmhk.jpg",
-"highlight": "",
-"warpType": "cylinder",
-"curve": 0.07,
-"blendMode": "normal",
-"opacity": 0.94,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "white",
-"points": [
-{ "x": 0.4, "y": 0.36 },
-{ "x": 0.6, "y": 0.36 },
-{ "x": 0.6, "y": 0.68 },
-{ "x": 0.4, "y": 0.68 }
-]
-},
-{
-"id": "botol-minum-putih",
-"name": "Botol Minum Matte Putih",
-"category": "apparel",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662612/mockups/wxclssidy3zulsahhxrd.jpg",
-"highlight": "",
-"warpType": "cylinder",
-"curve": 0.07,
-"blendMode": "multiply",
-"opacity": 0.94,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.4, "y": 0.36 },
-{ "x": 0.6, "y": 0.36 },
-{ "x": 0.6, "y": 0.68 },
-{ "x": 0.4, "y": 0.68 }
-]
-},
-{
-"id": "tote-bag-hitam",
-"name": "Tote Bag Kanvas Hitam",
-"category": "apparel",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662612/mockups/vlmiiiwq0ua67topxfcq.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "normal",
-"opacity": 0.92,
-"shadowStrength": 0,
-"padding": 0.08,
-"recommendedLogoTone": "white",
-"points": [
-{ "x": 0.3356, "y": 0.4939 },
-{ "x": 0.6631, "y": 0.4956 },
-{ "x": 0.6658, "y": 0.8064 },
-{ "x": 0.3375, "y": 0.8038 }
-]
-},
-{
-"id": "bantal-sofa-kanvas",
-"name": "Bantal Sofa Linen",
-"category": "apparel",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662613/mockups/y6m7e83xwmegst1a4ias.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.91,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.32, "y": 0.28 },
-{ "x": 0.68, "y": 0.28 },
-{ "x": 0.68, "y": 0.72 },
-{ "x": 0.32, "y": 0.72 }
-]
-},
-{
-"id": "lanyard-id-card",
-"name": "ID Card & Lanyard",
-"category": "apparel",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662613/mockups/el5qizmx7zdmasc2deip.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.95,
-"shadowStrength": 0,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.4135, "y": 0.5062 },
-{ "x": 0.5918, "y": 0.5088 },
-{ "x": 0.5905, "y": 0.8866 },
-{ "x": 0.4115, "y": 0.891 }
-]
-},
-{
-"id": "box-mailer-kraft",
-"name": "Box Mailer Kraft",
-"category": "packaging",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666227/mockups/mt9pjocgmjmlcswg7nes.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.92,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.4062, "y": 0.2183 },
-{ "x": 0.7774, "y": 0.375 },
-{ "x": 0.609, "y": 0.6189 },
-{ "x": 0.2127, "y": 0.4349 }
-]
-},
-{
-"id": "box-skincare-putih",
-"name": "Kotak Kemasan Skincare Putih",
-"category": "packaging",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666227/mockups/whi3vhvbwjponi9odejx.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.95,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.3831, "y": 0.2429 },
-{ "x": 0.5555, "y": 0.2508 },
-{ "x": 0.5542, "y": 0.7836 },
-{ "x": 0.3851, "y": 0.7651 }
-]
-},
-{
-"id": "botol-pump-skincare",
-"name": "Botol Pump Skincare Matte",
-"category": "packaging",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666226/mockups/czrotaiifmtw2swgbrgb.jpg",
-"highlight": "",
-"warpType": "cylinder",
-"curve": 0.05,
-"blendMode": "multiply",
-"opacity": 0.94,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.4208, "y": 0.4393 },
-{ "x": 0.574, "y": 0.4402 },
-{ "x": 0.5786, "y": 0.7615 },
-{ "x": 0.4221, "y": 0.7589 }
-]
-},
-{
-"id": "botol-kaca-amber",
-"name": "Botol Kaca Amber Minuman",
-"category": "packaging",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666226/mockups/e5ujtxedemzwctdn7yiq.jpg",
-"highlight": "",
-"warpType": "cylinder",
-"curve": 0.05,
-"blendMode": "multiply",
-"opacity": 0.94,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.3844, "y": 0.449 },
-{ "x": 0.6116, "y": 0.4454 },
-{ "x": 0.6116, "y": 0.7783 },
-{ "x": 0.3891, "y": 0.7818 }
-]
-},
-{
-"id": "kaleng-minuman-hitam",
-"name": "Kaleng Minuman Matte Hitam",
-"category": "packaging",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666226/mockups/jgllqkth5hycmqg6cnli.jpg",
-"highlight": "",
-"warpType": "cylinder",
-"curve": 0.05,
-"blendMode": "normal",
-"opacity": 0.94,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "white",
-"points": [
-{ "x": 0.3924, "y": 0.3125 },
-{ "x": 0.601, "y": 0.3116 },
-{ "x": 0.601, "y": 0.729 },
-{ "x": 0.397, "y": 0.7281 }
-]
-},
-{
-"id": "cup-es-kopi",
-"name": "Cup Es Kopi Susu",
-"category": "packaging",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666227/mockups/thl4dgqq8afi5kwmkkd6.jpg",
-"highlight": "",
-"warpType": "cylinder",
-"curve": 0.07,
-"blendMode": "normal",
-"opacity": 0.92,
-"shadowStrength": 0.1,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.362, "y": 0.4049 },
-{ "x": 0.6393, "y": 0.4049 },
-{ "x": 0.6109, "y": 0.758 },
-{ "x": 0.3844, "y": 0.7651 }
-]
-},
-{
-"id": "paper-bowl-makanan",
-"name": "Paper Bowl Kemasan Makanan",
-"category": "packaging",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666227/mockups/vpg7dn22myktfslbyj1r.jpg",
-"highlight": "",
-"warpType": "cylinder",
-"curve": 0.07,
-"blendMode": "multiply",
-"opacity": 0.94,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.33, "y": 0.48 },
-{ "x": 0.67, "y": 0.48 },
-{ "x": 0.64, "y": 0.74 },
-{ "x": 0.36, "y": 0.74 }
-]
-},
-{
-"id": "box-pastry-putih",
-"name": "Kotak Pastry & Kue Putih",
-"category": "packaging",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666228/mockups/nrt1goc3vw6iwvfjrskm.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.94,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.4571, "y": 0.2033 },
-{ "x": 0.7866, "y": 0.382 },
-{ "x": 0.5588, "y": 0.6585 },
-{ "x": 0.2141, "y": 0.4586 }
-]
-},
-{
-"id": "pouch-kopi-hitam",
-"name": "Standing Pouch Kopi Hitam",
-"category": "packaging",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666228/mockups/wufuwhtc9rboythpobmx.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "normal",
-"opacity": 0.93,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "white",
-"points": [
-{ "x": 0.34, "y": 0.34 },
-{ "x": 0.66, "y": 0.34 },
-{ "x": 0.6625, "y": 0.7431 },
-{ "x": 0.3382, "y": 0.7386 }
-]
-},
-{
-"id": "paper-bag-kraft",
-"name": "Paper Bag Kraft Cokelat",
-"category": "packaging",
-"image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666228/mockups/lmccblwdpkm7rhiphwe2.jpg",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.91,
-"shadowStrength": 0,
-"padding": 0.1,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.3316, "y": 0.4507 },
-{ "x": 0.6235, "y": 0.4956 },
-{ "x": 0.6125, "y": 0.82 },
-{ "x": 0.3225, "y": 0.77 }
-]
-},
-{
-"id": "notebook-hardcover",
-"name": "Buku Catatan Hardcover",
-"category": "stationery",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "normal",
-"opacity": 0.93,
-"shadowStrength": 0.1,
-"padding": 0.12,
-"recommendedLogoTone": "white",
-"points": [
-{ "x": 0.31, "y": 0.18 },
-{ "x": 0.67, "y": 0.18 },
-{ "x": 0.67, "y": 0.82 },
-{ "x": 0.31, "y": 0.82 }
-]
-},
-{
-"id": "kop-surat-a4",
-"name": "Kop Surat A4",
-"category": "stationery",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.96,
-"shadowStrength": 0,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.28, "y": 0.12 },
-{ "x": 0.72, "y": 0.12 },
-{ "x": 0.72, "y": 0.88 },
-{ "x": 0.28, "y": 0.88 }
-]
-},
-{
-"id": "amplop-bisnis-dl",
-"name": "Amplop Bisnis Minimalis",
-"category": "stationery",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.95,
-"shadowStrength": 0,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.22, "y": 0.44 },
-{ "x": 0.66, "y": 0.24 },
-{ "x": 0.8, "y": 0.44 },
-{ "x": 0.36, "y": 0.66 }
-]
-},
-{
-"id": "folder-dokumen-a4",
-"name": "Map Folder Presentasi",
-"category": "stationery",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.94,
-"shadowStrength": 0,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.26, "y": 0.36 },
-{ "x": 0.58, "y": 0.18 },
-{ "x": 0.78, "y": 0.54 },
-{ "x": 0.45, "y": 0.74 }
-]
-},
-{
-"id": "poster-bingkai-dinding",
-"name": "Poster Bingkai Dinding",
-"category": "stationery",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.96,
-"shadowStrength": 0,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.32, "y": 0.16 },
-{ "x": 0.68, "y": 0.16 },
-{ "x": 0.68, "y": 0.84 },
-{ "x": 0.32, "y": 0.84 }
-]
-},
-{
-"id": "kartu-terima-kasih",
-"name": "Kartu Terima Kasih / Postcard",
-"category": "stationery",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.95,
-"shadowStrength": 0,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.26, "y": 0.42 },
-{ "x": 0.62, "y": 0.25 },
-{ "x": 0.78, "y": 0.46 },
-{ "x": 0.42, "y": 0.65 }
-]
-},
-{
-"id": "brosur-lipat-tiga",
-"name": "Brosur Lipat Tiga",
-"category": "stationery",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.95,
-"shadowStrength": 0,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.34, "y": 0.2 },
-{ "x": 0.62, "y": 0.23 },
-{ "x": 0.62, "y": 0.8 },
-{ "x": 0.34, "y": 0.77 }
-]
-},
-{
-"id": "stiker-bulat-kemasan",
-"name": "Stiker Bulat Kemasan",
-"category": "stationery",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.95,
-"shadowStrength": 0,
-"padding": 0.14,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.32, "y": 0.26 },
-{ "x": 0.68, "y": 0.26 },
-{ "x": 0.68, "y": 0.74 },
-{ "x": 0.32, "y": 0.74 }
-]
-},
-{
-"id": "kalender-meja-minimalis",
-"name": "Kalender Meja Minimalis",
-"category": "stationery",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.95,
-"shadowStrength": 0,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.34, "y": 0.2 },
-{ "x": 0.66, "y": 0.2 },
-{ "x": 0.66, "y": 0.72 },
-{ "x": 0.34, "y": 0.72 }
-]
-},
-{
-"id": "hang-tag-baju",
-"name": "Hang Tag Pakaian",
-"category": "stationery",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.95,
-"shadowStrength": 0,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.36, "y": 0.28 },
-{ "x": 0.64, "y": 0.28 },
-{ "x": 0.64, "y": 0.8 },
-{ "x": 0.36, "y": 0.8 }
-]
-},
-{
-"id": "signboard-bulat-kafe",
-"name": "Signboard Bulat Gantung Kafe",
-"category": "signage",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.95,
-"shadowStrength": 0.15,
-"padding": 0.14,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.36, "y": 0.28 },
-{ "x": 0.65, "y": 0.31 },
-{ "x": 0.65, "y": 0.69 },
-{ "x": 0.36, "y": 0.72 }
-]
-},
-{
-"id": "papan-aframe-kafe",
-"name": "Papan A-Frame Trotoar",
-"category": "signage",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "normal",
-"opacity": 0.95,
-"shadowStrength": 0.15,
-"padding": 0.12,
-"recommendedLogoTone": "white",
-"points": [
-{ "x": 0.35, "y": 0.24 },
-{ "x": 0.62, "y": 0.26 },
-{ "x": 0.64, "y": 0.74 },
-{ "x": 0.33, "y": 0.72 }
-]
-},
-{
-"id": "billboard-kota-outdoor",
-"name": "Billboard Kota Minimalis",
-"category": "signage",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.96,
-"shadowStrength": 0,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.2, "y": 0.24 },
-{ "x": 0.8, "y": 0.19 },
-{ "x": 0.8, "y": 0.56 },
-{ "x": 0.2, "y": 0.58 }
-]
-},
-{
-"id": "lightbox-dinding-toko",
-"name": "Lightbox Dinding Toko",
-"category": "signage",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.95,
-"shadowStrength": 0.1,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.26, "y": 0.32 },
-{ "x": 0.74, "y": 0.35 },
-{ "x": 0.74, "y": 0.64 },
-{ "x": 0.26, "y": 0.68 }
-]
-},
-{
-"id": "rollup-banner-indoor",
-"name": "Roll-Up Banner Indoor",
-"category": "signage",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.94,
-"shadowStrength": 0,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.36, "y": 0.14 },
-{ "x": 0.64, "y": 0.14 },
-{ "x": 0.64, "y": 0.84 },
-{ "x": 0.36, "y": 0.84 }
-]
-},
-{
-"id": "mobil-van-branding",
-"name": "Mobil Van Branding",
-"category": "signage",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.95,
-"shadowStrength": 0,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.22, "y": 0.4 },
-{ "x": 0.64, "y": 0.4 },
-{ "x": 0.64, "y": 0.62 },
-{ "x": 0.22, "y": 0.62 }
-]
-},
-{
-"id": "smartphone-meja-kerja",
-"name": "Smartphone di Meja Kerja",
-"category": "digital",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.96,
-"shadowStrength": 0,
-"padding": 0.14,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.38, "y": 0.18 },
-{ "x": 0.62, "y": 0.18 },
-{ "x": 0.62, "y": 0.82 },
-{ "x": 0.38, "y": 0.82 }
-]
-},
-{
-"id": "tablet-stand-meja",
-"name": "Tablet di Stand Meja",
-"category": "digital",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.96,
-"shadowStrength": 0,
-"padding": 0.14,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.24, "y": 0.26 },
-{ "x": 0.76, "y": 0.22 },
-{ "x": 0.75, "y": 0.68 },
-{ "x": 0.25, "y": 0.66 }
-]
-},
-{
-"id": "monitor-desktop-studio",
-"name": "Monitor Desktop Studio",
-"category": "digital",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.96,
-"shadowStrength": 0,
-"padding": 0.14,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.22, "y": 0.2 },
-{ "x": 0.78, "y": 0.2 },
-{ "x": 0.78, "y": 0.62 },
-{ "x": 0.22, "y": 0.62 }
-]
-},
-{
-"id": "dinding-resepsionis-kantor",
-"name": "Dinding Resepsionis Kantor",
-"category": "signage",
-"image": "",
-"highlight": "",
-"warpType": "perspective",
-"curve": 0,
-"blendMode": "multiply",
-"opacity": 0.94,
-"shadowStrength": 0.25,
-"padding": 0.12,
-"recommendedLogoTone": "original",
-"points": [
-{ "x": 0.3, "y": 0.24 },
-{ "x": 0.7, "y": 0.24 },
-{ "x": 0.7, "y": 0.5 },
-{ "x": 0.3, "y": 0.5 }
-]
-}
-]
+    "version": "1.1",
+    "updatedAt": "2026-12-19",
+    "categories": [
+        {
+            "id": "apparel",
+            "label": "Apparel & Merch"
+        },
+        {
+            "id": "packaging",
+            "label": "Kemasan & F&B"
+        },
+        {
+            "id": "stationery",
+            "label": "Bisnis & Kantor"
+        },
+        {
+            "id": "signage",
+            "label": "Signage & Toko"
+        },
+        {
+            "id": "digital",
+            "label": "Digital & Gadget"
+        }
+    ],
+    "mockups": [
+        {
+            "id": "tote-bag-kanvas",
+            "name": "Tote Bag Kanvas",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647648/mockups/qem1zzx842zmhsmbjafu.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.92,
+            "shadowStrength": 0,
+            "padding": 0.08,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.3296, "y": 0.5018 },
+                { "x": 0.6704, "y": 0.5044 },
+                { "x": 0.6717, "y": 0.8293 },
+                { "x": 0.3276, "y": 0.8329 }
+            ]
+        },
+        {
+            "id": "kaos-hitam-studio",
+            "name": "Kaos Polos Hitam",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647648/mockups/skturglopvzbyxhdg96a.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "normal",
+            "opacity": 0.92,
+            "shadowStrength": 0,
+            "padding": 0.08,
+            "recommendedLogoTone": "white",
+            "points": [
+                { "x": 0.327, "y": 0.3451 },
+                { "x": 0.6526, "y": 0.3407 },
+                { "x": 0.6658, "y": 0.6841 },
+                { "x": 0.3197, "y": 0.6911 }
+            ]
+        },
+        {
+            "id": "mug-keramik-putih",
+            "name": "Mug Keramik Putih",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647648/mockups/bwfhwrp5m8gfxv5xrha0.jpg",
+            "highlight": "",
+            "warpType": "cylinder",
+            "curve": 0.07,
+            "blendMode": "multiply",
+            "opacity": 0.94,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.3593, "y": 0.4234 },
+                { "x": 0.6202, "y": 0.4322 },
+                { "x": 0.6189, "y": 0.7096 },
+                { "x": 0.3607, "y": 0.7052 }
+            ]
+        },
+        {
+            "id": "kartu-nama-meja",
+            "name": "Kartu Nama Premium",
+            "category": "stationery",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647647/mockups/v9nrfpc1avbex7sokutx.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.95,
+            "shadowStrength": 0,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.2761, "y": 0.4234 },
+                { "x": 0.603, "y": 0.2535 },
+                { "x": 0.7628, "y": 0.4164 },
+                { "x": 0.4227, "y": 0.6057 }
+            ]
+        },
+        {
+            "id": "signboard-dinding-kafe",
+            "name": "Signboard Dinding Toko",
+            "category": "signage",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647647/mockups/anxs6o3yirh2d5ucgw8y.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "normal",
+            "opacity": 0.96,
+            "shadowStrength": 0.25,
+            "padding": 0.12,
+            "recommendedLogoTone": "white",
+            "points": [
+                { "x": 0.3329, "y": 0.3257 },
+                { "x": 0.6724, "y": 0.3697 },
+                { "x": 0.6717, "y": 0.6233 },
+                { "x": 0.3309, "y": 0.6717 }
+            ]
+        },
+        {
+            "id": "kaos-putih-studio",
+            "name": "Kaos Polos Putih",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647646/mockups/xw0sqsmmcxqqozu5s33l.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.92,
+            "shadowStrength": 0,
+            "padding": 0.08,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.3454, "y": 0.3706 },
+                { "x": 0.6651, "y": 0.375 },
+                { "x": 0.6558, "y": 0.7228 },
+                { "x": 0.3441, "y": 0.7201 }
+            ]
+        },
+        {
+            "id": "cup-kopi-takeaway",
+            "name": "Cup Kopi Takeaway",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647647/mockups/ghrhgmce9oqh3kgt8v45.jpg",
+            "highlight": "",
+            "warpType": "cylinder",
+            "curve": 0.07,
+            "blendMode": "multiply",
+            "opacity": 0.94,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.3692, "y": 0.4542 },
+                { "x": 0.6341, "y": 0.4446 },
+                { "x": 0.61, "y": 0.72 },
+                { "x": 0.39, "y": 0.72 }
+            ]
+        },
+        {
+            "id": "paper-bag-premium",
+            "name": "Paper Bag Premium",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647646/mockups/wm6ypxvmtrennbvlndcm.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.93,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.3012, "y": 0.4701 },
+                { "x": 0.5938, "y": 0.5229 },
+                { "x": 0.5852, "y": 0.839 },
+                { "x": 0.2992, "y": 0.7747 }
+            ]
+        },
+        {
+            "id": "standing-pouch-kemasan",
+            "name": "Standing Pouch Kemasan",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647647/mockups/zuqveqifgtw5xyzcaarv.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.93,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.3433, "y": 0.3702 },
+                { "x": 0.6633, "y": 0.3702 },
+                { "x": 0.6733, "y": 0.7702 },
+                { "x": 0.3333, "y": 0.7702 }
+            ]
+        },
+        {
+            "id": "laptop-meja-kerja",
+            "name": "Layar Laptop di Meja",
+            "category": "digital",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647646/mockups/ldg0drtxcacpw0axovwx.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.96,
+            "shadowStrength": 0,
+            "padding": 0.14,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.4353, "y": 0.2244 },
+                { "x": 0.8212, "y": 0.2585 },
+                { "x": 0.7846, "y": 0.6277 },
+                { "x": 0.397, "y": 0.559 }
+            ]
+        },
+        {
+            "id": "hoodie-hitam-studio",
+            "name": "Hoodie Hitam Polos",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662614/mockups/fwfv4ldzgp0iitwzhzlt.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "normal",
+            "opacity": 0.92,
+            "shadowStrength": 0,
+            "padding": 0.08,
+            "recommendedLogoTone": "white",
+            "points": [
+                { "x": 0.35, "y": 0.4298 },
+                { "x": 0.65, "y": 0.4298 },
+                { "x": 0.65, "y": 0.6698 },
+                { "x": 0.35, "y": 0.6698 }
+            ]
+        },
+        {
+            "id": "hoodie-abu-studio",
+            "name": "Hoodie Abu-Abu Misty",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662614/mockups/y5tgned9qqydgftvzrck.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.92,
+            "shadowStrength": 0,
+            "padding": 0.08,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.3506, "y": 0.4571 },
+                { "x": 0.6506, "y": 0.4571 },
+                { "x": 0.6506, "y": 0.6971 },
+                { "x": 0.3506, "y": 0.6971 }
+            ]
+        },
+        {
+            "id": "crewneck-cream-studio",
+            "name": "Sweatshirt Crewneck Cream",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662614/mockups/aouc2tkjzugtt1hwv9wy.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.92,
+            "shadowStrength": 0,
+            "padding": 0.08,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.34, "y": 0.33 },
+                { "x": 0.66, "y": 0.33 },
+                { "x": 0.66, "y": 0.65 },
+                { "x": 0.34, "y": 0.65 }
+            ]
+        },
+        {
+            "id": "topi-baseball-kanvas",
+            "name": "Topi Baseball Kanvas",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662613/mockups/lakxka0ndwsu3v3saeqb.jpg",
+            "highlight": "",
+            "warpType": "cylinder",
+            "curve": -0.09,
+            "blendMode": "normal",
+            "opacity": 0.93,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "white",
+            "points": [
+                { "x": 0.3774, "y": 0.3626 },
+                { "x": 0.6174, "y": 0.3626 },
+                { "x": 0.6274, "y": 0.5626 },
+                { "x": 0.3674, "y": 0.5626 }
+            ]
+        },
+        {
+            "id": "apron-kanvas-kafe",
+            "name": "Apron Kanvas Barista",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662612/mockups/k8ninp8fsmkdmpoeoylg.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "overlay",
+            "opacity": 0.92,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.3626, "y": 0.5257 },
+                { "x": 0.6426, "y": 0.5257 },
+                { "x": 0.6426, "y": 0.7657 },
+                { "x": 0.3626, "y": 0.7657 }
+            ]
+        },
+        {
+            "id": "tumbler-matte-hitam",
+            "name": "Tumbler Stainless Matte Hitam",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662612/mockups/nzemcbqowjtmfyozlmhk.jpg",
+            "highlight": "",
+            "warpType": "cylinder",
+            "curve": 0.07,
+            "blendMode": "normal",
+            "opacity": 0.94,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "white",
+            "points": [
+                { "x": 0.4, "y": 0.36 },
+                { "x": 0.6, "y": 0.36 },
+                { "x": 0.6, "y": 0.68 },
+                { "x": 0.4, "y": 0.68 }
+            ]
+        },
+        {
+            "id": "botol-minum-putih",
+            "name": "Botol Minum Matte Putih",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662612/mockups/wxclssidy3zulsahhxrd.jpg",
+            "highlight": "",
+            "warpType": "cylinder",
+            "curve": 0.07,
+            "blendMode": "multiply",
+            "opacity": 0.94,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.4, "y": 0.36 },
+                { "x": 0.6, "y": 0.36 },
+                { "x": 0.6, "y": 0.68 },
+                { "x": 0.4, "y": 0.68 }
+            ]
+        },
+        {
+            "id": "tote-bag-hitam",
+            "name": "Tote Bag Kanvas Hitam",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662612/mockups/vlmiiiwq0ua67topxfcq.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "normal",
+            "opacity": 0.92,
+            "shadowStrength": 0,
+            "padding": 0.08,
+            "recommendedLogoTone": "white",
+            "points": [
+                { "x": 0.3356, "y": 0.4939 },
+                { "x": 0.6631, "y": 0.4956 },
+                { "x": 0.6658, "y": 0.8064 },
+                { "x": 0.3375, "y": 0.8038 }
+            ]
+        },
+        {
+            "id": "bantal-sofa-kanvas",
+            "name": "Bantal Sofa Linen",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662613/mockups/y6m7e83xwmegst1a4ias.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.91,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.32, "y": 0.28 },
+                { "x": 0.68, "y": 0.28 },
+                { "x": 0.68, "y": 0.72 },
+                { "x": 0.32, "y": 0.72 }
+            ]
+        },
+        {
+            "id": "lanyard-id-card",
+            "name": "ID Card & Lanyard",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797662613/mockups/el5qizmx7zdmasc2deip.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.95,
+            "shadowStrength": 0,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.4135, "y": 0.5062 },
+                { "x": 0.5918, "y": 0.5088 },
+                { "x": 0.5905, "y": 0.8866 },
+                { "x": 0.4115, "y": 0.891 }
+            ]
+        },
+        {
+            "id": "box-mailer-kraft",
+            "name": "Box Mailer Kraft",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666227/mockups/mt9pjocgmjmlcswg7nes.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.92,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.4062, "y": 0.2183 },
+                { "x": 0.7774, "y": 0.375 },
+                { "x": 0.609, "y": 0.6189 },
+                { "x": 0.2127, "y": 0.4349 }
+            ]
+        },
+        {
+            "id": "box-skincare-putih",
+            "name": "Kotak Kemasan Skincare Putih",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666227/mockups/whi3vhvbwjponi9odejx.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.95,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.3831, "y": 0.2429 },
+                { "x": 0.5555, "y": 0.2508 },
+                { "x": 0.5542, "y": 0.7836 },
+                { "x": 0.3851, "y": 0.7651 }
+            ]
+        },
+        {
+            "id": "botol-pump-skincare",
+            "name": "Botol Pump Skincare Matte",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666226/mockups/czrotaiifmtw2swgbrgb.jpg",
+            "highlight": "",
+            "warpType": "cylinder",
+            "curve": 0.05,
+            "blendMode": "multiply",
+            "opacity": 0.94,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.4208, "y": 0.4393 },
+                { "x": 0.574, "y": 0.4402 },
+                { "x": 0.5786, "y": 0.7615 },
+                { "x": 0.4221, "y": 0.7589 }
+            ]
+        },
+        {
+            "id": "botol-kaca-amber",
+            "name": "Botol Kaca Amber Minuman",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666226/mockups/e5ujtxedemzwctdn7yiq.jpg",
+            "highlight": "",
+            "warpType": "cylinder",
+            "curve": 0.05,
+            "blendMode": "multiply",
+            "opacity": 0.94,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.3844, "y": 0.449 },
+                { "x": 0.6116, "y": 0.4454 },
+                { "x": 0.6116, "y": 0.7783 },
+                { "x": 0.3891, "y": 0.7818 }
+            ]
+        },
+        {
+            "id": "kaleng-minuman-hitam",
+            "name": "Kaleng Minuman Matte Hitam",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666226/mockups/jgllqkth5hycmqg6cnli.jpg",
+            "highlight": "",
+            "warpType": "cylinder",
+            "curve": 0.05,
+            "blendMode": "normal",
+            "opacity": 0.94,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "white",
+            "points": [
+                { "x": 0.3924, "y": 0.3125 },
+                { "x": 0.601, "y": 0.3116 },
+                { "x": 0.601, "y": 0.729 },
+                { "x": 0.397, "y": 0.7281 }
+            ]
+        },
+        {
+            "id": "cup-es-kopi",
+            "name": "Cup Es Kopi Susu",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666227/mockups/thl4dgqq8afi5kwmkkd6.jpg",
+            "highlight": "",
+            "warpType": "cylinder",
+            "curve": 0.07,
+            "blendMode": "normal",
+            "opacity": 0.92,
+            "shadowStrength": 0.1,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.362, "y": 0.4049 },
+                { "x": 0.6393, "y": 0.4049 },
+                { "x": 0.6109, "y": 0.758 },
+                { "x": 0.3844, "y": 0.7651 }
+            ]
+        },
+        {
+            "id": "paper-bowl-makanan",
+            "name": "Paper Bowl Kemasan Makanan",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666227/mockups/vpg7dn22myktfslbyj1r.jpg",
+            "highlight": "",
+            "warpType": "cylinder",
+            "curve": 0.07,
+            "blendMode": "multiply",
+            "opacity": 0.94,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.33, "y": 0.48 },
+                { "x": 0.67, "y": 0.48 },
+                { "x": 0.64, "y": 0.74 },
+                { "x": 0.36, "y": 0.74 }
+            ]
+        },
+        {
+            "id": "box-pastry-putih",
+            "name": "Kotak Pastry & Kue Putih",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666228/mockups/nrt1goc3vw6iwvfjrskm.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.94,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.4571, "y": 0.2033 },
+                { "x": 0.7866, "y": 0.382 },
+                { "x": 0.5588, "y": 0.6585 },
+                { "x": 0.2141, "y": 0.4586 }
+            ]
+        },
+        {
+            "id": "pouch-kopi-hitam",
+            "name": "Standing Pouch Kopi Hitam",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666228/mockups/wufuwhtc9rboythpobmx.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "normal",
+            "opacity": 0.93,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "white",
+            "points": [
+                { "x": 0.34, "y": 0.34 },
+                { "x": 0.66, "y": 0.34 },
+                { "x": 0.6625, "y": 0.7431 },
+                { "x": 0.3382, "y": 0.7386 }
+            ]
+        },
+        {
+            "id": "paper-bag-kraft",
+            "name": "Paper Bag Kraft Cokelat",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797666228/mockups/lmccblwdpkm7rhiphwe2.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.91,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.3316, "y": 0.4507 },
+                { "x": 0.6235, "y": 0.4956 },
+                { "x": 0.6125, "y": 0.82 },
+                { "x": 0.3225, "y": 0.77 }
+            ]
+        },
+        {
+            "id": "notebook-hardcover",
+            "name": "Buku Catatan Hardcover",
+            "category": "stationery",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797695131/mockups/z1rkepoqublb0sont7fe.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "normal",
+            "opacity": 0.93,
+            "shadowStrength": 0.1,
+            "padding": 0.12,
+            "recommendedLogoTone": "white",
+            "points": [
+                { "x": 0.31, "y": 0.18 },
+                { "x": 0.67, "y": 0.18 },
+                { "x": 0.67, "y": 0.82 },
+                { "x": 0.31, "y": 0.82 }
+            ]
+        },
+        {
+            "id": "kop-surat-a4",
+            "name": "Kop Surat A4",
+            "category": "stationery",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797695131/mockups/tmpq2vpkbmrbvddqssn4.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.96,
+            "shadowStrength": 0,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.28, "y": 0.12 },
+                { "x": 0.72, "y": 0.12 },
+                { "x": 0.72, "y": 0.88 },
+                { "x": 0.28, "y": 0.88 }
+            ]
+        },
+        {
+            "id": "amplop-bisnis-dl",
+            "name": "Amplop Bisnis Minimalis",
+            "category": "stationery",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797695131/mockups/ou5z9jgsoahvf7spozhs.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.95,
+            "shadowStrength": 0,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.22, "y": 0.44 },
+                { "x": 0.66, "y": 0.24 },
+                { "x": 0.8, "y": 0.44 },
+                { "x": 0.36, "y": 0.66 }
+            ]
+        },
+        {
+            "id": "folder-dokumen-a4",
+            "name": "Map Folder Presentasi",
+            "category": "stationery",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797695131/mockups/preze0h91rqdjhqea2dx.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.94,
+            "shadowStrength": 0,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.26, "y": 0.36 },
+                { "x": 0.58, "y": 0.18 },
+                { "x": 0.78, "y": 0.54 },
+                { "x": 0.45, "y": 0.74 }
+            ]
+        },
+        {
+            "id": "poster-bingkai-dinding",
+            "name": "Poster Bingkai Dinding",
+            "category": "stationery",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797695130/mockups/ekpeo9iwbhqwnfozalvj.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.96,
+            "shadowStrength": 0,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.32, "y": 0.16 },
+                { "x": 0.68, "y": 0.16 },
+                { "x": 0.68, "y": 0.84 },
+                { "x": 0.32, "y": 0.84 }
+            ]
+        },
+        {
+            "id": "kartu-terima-kasih",
+            "name": "Kartu Terima Kasih / Postcard",
+            "category": "stationery",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797695131/mockups/cemjv3avccmsi5tmta9i.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.95,
+            "shadowStrength": 0,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.26, "y": 0.42 },
+                { "x": 0.62, "y": 0.25 },
+                { "x": 0.78, "y": 0.46 },
+                { "x": 0.42, "y": 0.65 }
+            ]
+        },
+        {
+            "id": "brosur-lipat-tiga",
+            "name": "Brosur Lipat Tiga",
+            "category": "stationery",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797695132/mockups/wsnsdoicyoxiaviw99zd.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.95,
+            "shadowStrength": 0,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.34, "y": 0.2 },
+                { "x": 0.62, "y": 0.23 },
+                { "x": 0.62, "y": 0.8 },
+                { "x": 0.34, "y": 0.77 }
+            ]
+        },
+        {
+            "id": "stiker-bulat-kemasan",
+            "name": "Stiker Bulat Kemasan",
+            "category": "stationery",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797695132/mockups/rfsrudgb9fs6jjgcn8jz.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.95,
+            "shadowStrength": 0,
+            "padding": 0.14,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.32, "y": 0.26 },
+                { "x": 0.68, "y": 0.26 },
+                { "x": 0.68, "y": 0.74 },
+                { "x": 0.32, "y": 0.74 }
+            ]
+        },
+        {
+            "id": "kalender-meja-minimalis",
+            "name": "Kalender Meja Minimalis",
+            "category": "stationery",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797695132/mockups/vcpaycbnmrauqt7mwzs9.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.95,
+            "shadowStrength": 0,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.34, "y": 0.2 },
+                { "x": 0.66, "y": 0.2 },
+                { "x": 0.66, "y": 0.72 },
+                { "x": 0.34, "y": 0.72 }
+            ]
+        },
+        {
+            "id": "hang-tag-baju",
+            "name": "Hang Tag Pakaian",
+            "category": "stationery",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797695132/mockups/sjycfvinpdpxbyv2jwak.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.95,
+            "shadowStrength": 0,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.36, "y": 0.28 },
+                { "x": 0.64, "y": 0.28 },
+                { "x": 0.64, "y": 0.8 },
+                { "x": 0.36, "y": 0.8 }
+            ]
+        },
+        {
+            "id": "signboard-bulat-kafe",
+            "name": "Signboard Bulat Gantung Kafe",
+            "category": "signage",
+            "image": "",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.95,
+            "shadowStrength": 0.15,
+            "padding": 0.14,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.36, "y": 0.28 },
+                { "x": 0.65, "y": 0.31 },
+                { "x": 0.65, "y": 0.69 },
+                { "x": 0.36, "y": 0.72 }
+            ]
+        },
+        {
+            "id": "papan-aframe-kafe",
+            "name": "Papan A-Frame Trotoar",
+            "category": "signage",
+            "image": "",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "normal",
+            "opacity": 0.95,
+            "shadowStrength": 0.15,
+            "padding": 0.12,
+            "recommendedLogoTone": "white",
+            "points": [
+                { "x": 0.35, "y": 0.24 },
+                { "x": 0.62, "y": 0.26 },
+                { "x": 0.64, "y": 0.74 },
+                { "x": 0.33, "y": 0.72 }
+            ]
+        },
+        {
+            "id": "billboard-kota-outdoor",
+            "name": "Billboard Kota Minimalis",
+            "category": "signage",
+            "image": "",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.96,
+            "shadowStrength": 0,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.2, "y": 0.24 },
+                { "x": 0.8, "y": 0.19 },
+                { "x": 0.8, "y": 0.56 },
+                { "x": 0.2, "y": 0.58 }
+            ]
+        },
+        {
+            "id": "lightbox-dinding-toko",
+            "name": "Lightbox Dinding Toko",
+            "category": "signage",
+            "image": "",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.95,
+            "shadowStrength": 0.1,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.26, "y": 0.32 },
+                { "x": 0.74, "y": 0.35 },
+                { "x": 0.74, "y": 0.64 },
+                { "x": 0.26, "y": 0.68 }
+            ]
+        },
+        {
+            "id": "rollup-banner-indoor",
+            "name": "Roll-Up Banner Indoor",
+            "category": "signage",
+            "image": "",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.94,
+            "shadowStrength": 0,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.36, "y": 0.14 },
+                { "x": 0.64, "y": 0.14 },
+                { "x": 0.64, "y": 0.84 },
+                { "x": 0.36, "y": 0.84 }
+            ]
+        },
+        {
+            "id": "mobil-van-branding",
+            "name": "Mobil Van Branding",
+            "category": "signage",
+            "image": "",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.95,
+            "shadowStrength": 0,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.22, "y": 0.4 },
+                { "x": 0.64, "y": 0.4 },
+                { "x": 0.64, "y": 0.62 },
+                { "x": 0.22, "y": 0.62 }
+            ]
+        },
+        {
+            "id": "smartphone-meja-kerja",
+            "name": "Smartphone di Meja Kerja",
+            "category": "digital",
+            "image": "",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.96,
+            "shadowStrength": 0,
+            "padding": 0.14,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.38, "y": 0.18 },
+                { "x": 0.62, "y": 0.18 },
+                { "x": 0.62, "y": 0.82 },
+                { "x": 0.38, "y": 0.82 }
+            ]
+        },
+        {
+            "id": "tablet-stand-meja",
+            "name": "Tablet di Stand Meja",
+            "category": "digital",
+            "image": "",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.96,
+            "shadowStrength": 0,
+            "padding": 0.14,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.24, "y": 0.26 },
+                { "x": 0.76, "y": 0.22 },
+                { "x": 0.75, "y": 0.68 },
+                { "x": 0.25, "y": 0.66 }
+            ]
+        },
+        {
+            "id": "monitor-desktop-studio",
+            "name": "Monitor Desktop Studio",
+            "category": "digital",
+            "image": "",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.96,
+            "shadowStrength": 0,
+            "padding": 0.14,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.22, "y": 0.2 },
+                { "x": 0.78, "y": 0.2 },
+                { "x": 0.78, "y": 0.62 },
+                { "x": 0.22, "y": 0.62 }
+            ]
+        },
+        {
+            "id": "dinding-resepsionis-kantor",
+            "name": "Dinding Resepsionis Kantor",
+            "category": "signage",
+            "image": "",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.94,
+            "shadowStrength": 0.25,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.3, "y": 0.24 },
+                { "x": 0.7, "y": 0.24 },
+                { "x": 0.7, "y": 0.5 },
+                { "x": 0.3, "y": 0.5 }
+            ]
+        }
+    ]
 }
