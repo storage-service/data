@@ -480,11 +480,11 @@
             "highlight": "",
             "warpType": "perspective",
             "curve": 0,
-            "blendMode": "overlay",
+            "blendMode": "screen",
             "opacity": 0.92,
             "shadowStrength": 0,
             "padding": 0.1,
-            "recommendedLogoTone": "original",
+            "recommendedLogoTone": "white",
             "points": [
                 {
                     "x": 0.3626,
