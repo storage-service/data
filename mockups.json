@@ -1,113 +1,113 @@
 {
-  "version": "1.0",
-  "updatedAt": "2026-12-19",
-  "categories": [
-    { "id": "apparel", "label": "Apparel & Merch" },
-    { "id": "packaging", "label": "Kemasan & F&B" },
-    { "id": "stationery", "label": "Bisnis & Kantor" },
-    { "id": "signage", "label": "Signage & Toko" },
-    { "id": "digital", "label": "Digital & Gadget" }
-  ],
-  "mockups": [
-    {
-      "id": "tote-bag-kanvas",
-      "name": "Tote Bag Kanvas",
-      "category": "apparel",
-      "image": "https://res.cloudinary.com/CLOUD_NAME/image/upload/v1/brand-mockup/totebag-kanvas.jpg",
-      "highlight": "",
-      "warpType": "perspective",
-      "curve": 0,
-      "blendMode": "multiply",
-      "opacity": 0.92,
-      "shadowStrength": 0,
-      "padding": 0.08,
-      "recommendedLogoTone": "original",
-      "points": [
-        { "x": 0.315, "y": 0.445 },
-        { "x": 0.685, "y": 0.442 },
-        { "x": 0.692, "y": 0.778 },
-        { "x": 0.308, "y": 0.782 }
-      ]
-    },
-    {
-      "id": "kaos-hitam-studio",
-      "name": "Kaos Polos Hitam",
-      "category": "apparel",
-      "image": "https://res.cloudinary.com/CLOUD_NAME/image/upload/v1/brand-mockup/kaos-hitam.jpg",
-      "highlight": "",
-      "warpType": "perspective",
-      "curve": 0,
-      "blendMode": "normal",
-      "opacity": 0.92,
-      "shadowStrength": 0,
-      "padding": 0.08,
-      "recommendedLogoTone": "white",
-      "points": [
-        { "x": 0.365, "y": 0.305 },
-        { "x": 0.635, "y": 0.305 },
-        { "x": 0.640, "y": 0.560 },
-        { "x": 0.360, "y": 0.560 }
-      ]
-    },
-    {
-      "id": "mug-keramik-putih",
-      "name": "Mug Keramik Putih",
-      "category": "packaging",
-      "image": "https://res.cloudinary.com/CLOUD_NAME/image/upload/v1/brand-mockup/mug-keramik.jpg",
-      "highlight": "",
-      "warpType": "cylinder",
-      "curve": 0.14,
-      "blendMode": "multiply",
-      "opacity": 0.94,
-      "shadowStrength": 0,
-      "padding": 0.1,
-      "recommendedLogoTone": "original",
-      "points": [
-        { "x": 0.320, "y": 0.340 },
-        { "x": 0.640, "y": 0.340 },
-        { "x": 0.635, "y": 0.710 },
-        { "x": 0.325, "y": 0.710 }
-      ]
-    },
-    {
-      "id": "kartu-nama-meja",
-      "name": "Kartu Nama Premium",
-      "category": "stationery",
-      "image": "https://res.cloudinary.com/CLOUD_NAME/image/upload/v1/brand-mockup/kartu-nama.jpg",
-      "highlight": "",
-      "warpType": "perspective",
-      "curve": 0,
-      "blendMode": "multiply",
-      "opacity": 0.95,
-      "shadowStrength": 0,
-      "padding": 0.12,
-      "recommendedLogoTone": "original",
-      "points": [
-        { "x": 0.280, "y": 0.390 },
-        { "x": 0.695, "y": 0.285 },
-        { "x": 0.785, "y": 0.575 },
-        { "x": 0.365, "y": 0.695 }
-      ]
-    },
-    {
-      "id": "signboard-dinding-kafe",
-      "name": "Signboard Dinding Toko",
-      "category": "signage",
-      "image": "https://res.cloudinary.com/CLOUD_NAME/image/upload/v1/brand-mockup/signboard-dinding.jpg",
-      "highlight": "",
-      "warpType": "perspective",
-      "curve": 0,
-      "blendMode": "normal",
-      "opacity": 0.96,
-      "shadowStrength": 0.25,
-      "padding": 0.12,
-      "recommendedLogoTone": "white",
-      "points": [
-        { "x": 0.340, "y": 0.260 },
-        { "x": 0.675, "y": 0.235 },
-        { "x": 0.670, "y": 0.560 },
-        { "x": 0.345, "y": 0.575 }
-      ]
-    }
-  ]
+    "version": "1.0",
+    "updatedAt": "2026-12-19",
+    "categories": [
+        { "id": "apparel", "label": "Apparel & Merch" },
+        { "id": "packaging", "label": "Kemasan & F&B" },
+        { "id": "stationery", "label": "Bisnis & Kantor" },
+        { "id": "signage", "label": "Signage & Toko" },
+        { "id": "digital", "label": "Digital & Gadget" }
+    ],
+    "mockups": [
+        {
+            "id": "tote-bag-kanvas",
+            "name": "Tote Bag Kanvas",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647648/mockups/qem1zzx842zmhsmbjafu.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.92,
+            "shadowStrength": 0,
+            "padding": 0.08,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.315, "y": 0.445 },
+                { "x": 0.685, "y": 0.442 },
+                { "x": 0.692, "y": 0.778 },
+                { "x": 0.308, "y": 0.782 }
+            ]
+        },
+        {
+            "id": "kaos-hitam-studio",
+            "name": "Kaos Polos Hitam",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647648/mockups/skturglopvzbyxhdg96a.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "normal",
+            "opacity": 0.92,
+            "shadowStrength": 0,
+            "padding": 0.08,
+            "recommendedLogoTone": "white",
+            "points": [
+                { "x": 0.365, "y": 0.305 },
+                { "x": 0.635, "y": 0.305 },
+                { "x": 0.64, "y": 0.56 },
+                { "x": 0.36, "y": 0.56 }
+            ]
+        },
+        {
+            "id": "mug-keramik-putih",
+            "name": "Mug Keramik Putih",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647648/mockups/bwfhwrp5m8gfxv5xrha0.jpg",
+            "highlight": "",
+            "warpType": "cylinder",
+            "curve": 0.14,
+            "blendMode": "multiply",
+            "opacity": 0.94,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.32, "y": 0.34 },
+                { "x": 0.64, "y": 0.34 },
+                { "x": 0.635, "y": 0.71 },
+                { "x": 0.325, "y": 0.71 }
+            ]
+        },
+        {
+            "id": "kartu-nama-meja",
+            "name": "Kartu Nama Premium",
+            "category": "stationery",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647647/mockups/v9nrfpc1avbex7sokutx.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.95,
+            "shadowStrength": 0,
+            "padding": 0.12,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.28, "y": 0.39 },
+                { "x": 0.695, "y": 0.285 },
+                { "x": 0.785, "y": 0.575 },
+                { "x": 0.365, "y": 0.695 }
+            ]
+        },
+        {
+            "id": "signboard-dinding-kafe",
+            "name": "Signboard Dinding Toko",
+            "category": "signage",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647647/mockups/anxs6o3yirh2d5ucgw8y.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "normal",
+            "opacity": 0.96,
+            "shadowStrength": 0.25,
+            "padding": 0.12,
+            "recommendedLogoTone": "white",
+            "points": [
+                { "x": 0.34, "y": 0.26 },
+                { "x": 0.675, "y": 0.235 },
+                { "x": 0.67, "y": 0.56 },
+                { "x": 0.345, "y": 0.575 }
+            ]
+        }
+    ]
 }
