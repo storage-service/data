@@ -108,6 +108,106 @@
                 { "x": 0.67, "y": 0.56 },
                 { "x": 0.345, "y": 0.575 }
             ]
+        },
+        {
+            "id": "kaos-putih-studio",
+            "name": "Kaos Polos Putih",
+            "category": "apparel",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647646/mockups/xw0sqsmmcxqqozu5s33l.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.92,
+            "shadowStrength": 0,
+            "padding": 0.08,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.365, "y": 0.305 },
+                { "x": 0.635, "y": 0.305 },
+                { "x": 0.64, "y": 0.56 },
+                { "x": 0.36, "y": 0.56 }
+            ]
+        },
+        {
+            "id": "cup-kopi-takeaway",
+            "name": "Cup Kopi Takeaway",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647647/mockups/ghrhgmce9oqh3kgt8v45.jpg",
+            "highlight": "",
+            "warpType": "cylinder",
+            "curve": 0.15,
+            "blendMode": "multiply",
+            "opacity": 0.94,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.365, "y": 0.34 },
+                { "x": 0.635, "y": 0.34 },
+                { "x": 0.61, "y": 0.72 },
+                { "x": 0.39, "y": 0.72 }
+            ]
+        },
+        {
+            "id": "paper-bag-premium",
+            "name": "Paper Bag Premium",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647646/mockups/wm6ypxvmtrennbvlndcm.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.93,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.32, "y": 0.37 },
+                { "x": 0.655, "y": 0.355 },
+                { "x": 0.66, "y": 0.755 },
+                { "x": 0.325, "y": 0.78 }
+            ]
+        },
+        {
+            "id": "standing-pouch-kemasan",
+            "name": "Standing Pouch Kemasan",
+            "category": "packaging",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647647/mockups/zuqveqifgtw5xyzcaarv.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.93,
+            "shadowStrength": 0,
+            "padding": 0.1,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.34, "y": 0.32 },
+                { "x": 0.66, "y": 0.32 },
+                { "x": 0.67, "y": 0.72 },
+                { "x": 0.33, "y": 0.72 }
+            ]
+        },
+        {
+            "id": "laptop-meja-kerja",
+            "name": "Layar Laptop di Meja",
+            "category": "digital",
+            "image": "https://res.cloudinary.com/image-cloudinary/image/upload/v1797647646/mockups/ldg0drtxcacpw0axovwx.jpg",
+            "highlight": "",
+            "warpType": "perspective",
+            "curve": 0,
+            "blendMode": "multiply",
+            "opacity": 0.96,
+            "shadowStrength": 0,
+            "padding": 0.14,
+            "recommendedLogoTone": "original",
+            "points": [
+                { "x": 0.275, "y": 0.22 },
+                { "x": 0.705, "y": 0.255 },
+                { "x": 0.685, "y": 0.595 },
+                { "x": 0.295, "y": 0.565 }
+            ]
         }
     ]
 }
